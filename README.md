@@ -311,6 +311,19 @@ node src/export-cookies.js --dir "D:\账号备份"
 | 上传后等不到完成信号 | 转码慢 | 等，或调大 `uploadTimeoutSeconds` |
 | 窗口打不开 | 用户数据目录写不进去 | 用 `百家号助手.cmd` 启动（带 `--user-data-dir`） |
 
+## 从源码运行
+
+不想装安装包，直接跑源码也可以。需要 **Node.js 18+**（Windows 10/11）。
+
+```bat
+npm install
+npx playwright install chromium   :: 首次需要下载浏览器内核（约 150 MB）
+npm start                         :: 打开窗口程序
+node src/index.js --help          :: 命令行用法
+```
+
+数据目录（`profiles/`、`vault/`、`data/`、`out/`、`runtime/`）都在仓库根目录下，已被 `.gitignore` 排除，不会被误提交。
+
 ## 目录
 
 ```
