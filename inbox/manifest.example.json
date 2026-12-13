@@ -1,0 +1,20 @@
+{
+  "_说明": "复制成 manifest.json 后改成你自己的内容。publish 为 true 才真正发布，不加则存草稿。",
+  "account": "号01",
+  "gapSeconds": 90,
+  "items": [
+    {
+      "file": "inbox/01.mp4",
+      "title": "标题要求八到四十个字符之间",
+      "tag": "标签一,标签二",
+      "cover": "inbox/01.jpg",
+      "publish": false
+    },
+    {
+      "file": "inbox/02.mp4",
+      "title": "第二条视频的标题也有八个字符",
+      "tag": "标签一",
+      "publish": false
+    }
+  ]
+}

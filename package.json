@@ -1,0 +1,25 @@
+﻿{
+  "name": "bjh-tool",
+  "version": "1.2.0",
+  "private": true,
+  "description": "百家号视频发布助手：窗口程序，登录态复用，批量发布",
+  "main": "electron/main.js",
+  "scripts": {
+    "start": "electron .",
+    "cli": "node src/index.js",
+    "login": "node src/index.js login",
+    "publish": "node src/index.js publish",
+    "batch": "node src/index.js batch",
+    "inspect": "node src/index.js inspect",
+    "selftest": "node src/selftest.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "electron": "^45.7.0"
+  },
+  "dependencies": {
+    "playwright": "^1.57.0"
+  }
+}

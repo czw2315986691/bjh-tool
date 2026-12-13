@@ -1,0 +1,18 @@
+{
+  "_说明": "发布页改版时只改这里，不用改代码。以 # . [ 开头或含 = 的按 CSS 选择器处理，其余按可见文字匹配。",
+  "homeUrl": "https://baijiahao.baidu.com/builder/rc/home",
+  "publishUrls": [
+    "https://baijiahao.baidu.com/builder/rc/edit?type=videoV2",
+    "https://baijiahao.baidu.com/builder/rc/edit?type=video"
+  ],
+  "publishEntryClicks": ["发布作品", "发布视频", "发布"],
+  "fileInput": ["input[type=file]"],
+  "title": ["[class*=\"contentEdit\"]", "div[contenteditable=\"true\"]"],
+  "coverTrigger": ["上传封面", "更换封面", "设置封面", "修改封面"],
+  "tagInput": ["input[placeholder*='标签']", "input[placeholder*='话题']"],
+  "submit": ["发布"],
+  "draft": ["存草稿"],
+  "uploadDoneHints": ["上传成功", "上传完成", "已上传", "转码中"],
+  "gapSeconds": 90,
+  "uploadTimeoutSeconds": 900
+}

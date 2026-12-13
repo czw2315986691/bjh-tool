@@ -1,0 +1,26 @@
+# ===== 依赖 =====
+node_modules/
+
+# ===== 运行时 / 构建产物（体积大或绑本机环境）=====
+runtime/
+packaging/stage/
+out/
+dist/
+*.exe
+*.msi
+*.log
+
+# ===== 本机数据：账号、Cookie、登录态、密码密文 —— 绝不入库 =====
+vault/
+profiles/
+data/
+logs/
+inbox/*
+!inbox/manifest.example.json
+
+# ===== 编辑器 / 系统 =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
